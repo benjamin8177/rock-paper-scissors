@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="../../index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Bosh sahifaga</a>
+    
+    <div class="container">
+        <h1>Tosh, Qaychi, Qog'oz</h1>
+        <p class="subtitle">O'zingiz tanlang va kompyuterni yenging!</p>
+
+        <div class="score-board">
+            <div class="score">
+                <span id="user-score">0</span>
+                <p>Siz</p>
+            </div>
+            <div class="score">
+                <span id="comp-score">0</span>
+                <p>Kompyuter</p>
+            </div>
+        </div>
+
+        <div class="choices">
+            <button class="choice" id="r" onclick="playGame('r')">✊ Tosh</button>
+            <button class="choice" id="p" onclick="playGame('p')">✋ Qog'oz</button>
+            <button class="choice" id="s" onclick="playGame('s')">✌️ Qaychi</button>
+        </div>
+
+        <div class="result-message" id="action-message">
+            O'yinni boshlash uchun boshlang!
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
